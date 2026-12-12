@@ -1,33 +1,3 @@
-/*
- * Monitor de temperatura multicanal (vacinas / insulina) - MSP430F5529 LaunchPad
- * Projeto Final de Sistemas Microprocessados.
- *
- * Fluxo:
- *   TimerA0 (ACLK) --borda TA0.1--> ADC12 (sequencia A0..A(N_CH-1)) --DMA--> adc_buf[]
- *   DMA conclui o bloco -> ISR acumula N_AVG sequencias -> acorda a CPU (main)
- *   main converte para graus C, avalia limites/alarmes, grava log (com data/hora
- *   do RTC DS1302) e atende a UART. CPU dorme em LPM3 o resto do tempo.
- *
- * Numero de canais: mude so N_CH (1 a 4). Pinos, ADC, LEDs e DMA se ajustam.
- *
- * MAPA DE PINOS:
- *   P6.0..P6.(N_CH-1)  A0..  entradas dos divisores com NTC (canais 1..N_CH)
- *   P6.4        GPIO    habilita os divisores (so liga durante a amostragem)
- *   P4.4 / P4.5 UCA1    UART (backchannel USB da LaunchPad), 9600 8N1
- *   P4.0..P4.(N_CH-1)   LEDs de alarme dos canais
- *   P4.7        GPIO    LED verde da placa (batimento: pisca a cada atualizacao)
- *   P1.0        GPIO    LED vermelho da placa (alarme geral)
- *   P2.4        TA2.1   buzzer passivo (PWM ~4 kHz)
- *   P2.1        GPIO    botao S1 da placa (reconhece/silencia alarme)
- *   P3.0        GPIO    DS1302 DAT (I/O)       \
- *   P3.1        GPIO    DS1302 CLK (SCLK)       > protocolo de 3 fios por bit-bang
- *   P3.2        GPIO    DS1302 RST (CE)        /
- *   P5.4 / P5.5 XT1     cristal 32768 Hz da placa
- *
- * Comandos UART (terminar com Enter):
- *   STATUS | GET n | LIM n min max | LOG n k | TIME | SETTIME aa mm dd hh mm ss | ACK | DBG
- *   ex.: SETTIME 26 11 28 14 30 00
- */
 
 #include <msp430.h>
 #include <stdint.h>
