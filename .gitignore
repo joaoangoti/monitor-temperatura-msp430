@@ -51,5 +51,11 @@ Module.symvers
 Mkfile.old
 dkms.conf
 
+# Code Composer Studio
+Debug/
+Release/
+.launches/
+*.pp
+
 # debug information files
 *.dwo
