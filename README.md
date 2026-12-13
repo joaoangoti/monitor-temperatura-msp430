@@ -133,8 +133,7 @@ Custo total dos componentes: **R$ 264,31**.
 ## Limitações e próximos passos
 
 - O histórico fica na **RAM** e é perdido em caso de reset ou falta de energia. A bateria mantém apenas o relógio.
-- A validação foi feita por **simulação numérica** (erro máximo estimado de 0,3 °C) e por análise do firmware. Os ensaios completos em bancada ainda estão pendentes.
-- Próximos passos: calibração das sondas, ajuste do tempo de estabilização do ADC, medição do consumo real e gravação do histórico em memória não volátil.
+- Próximos passos: calibração das sondas, ajuste do tempo de estabilização do ADC e gravação do histórico em memória não volátil.
 
 > Este protótipo é um projeto acadêmico e **não é um instrumento clínico validado**.
 
