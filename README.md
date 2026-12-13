@@ -2,7 +2,7 @@
 
 Sistema embarcado de baixo custo que monitora a temperatura de refrigeradores de vacinas e insulina em **dois canais simultâneos** (expansível até quatro), aciona **alarme sonoro e visual** quando a temperatura sai da faixa segura e mantém um **histórico com data e hora**, consultável pela porta serial.
 
-![Montagem do protótipo](docs/montagem.jpg)
+![Montagem do protótipo](docs/montagemfisica.jpeg)
 
 > Projeto final da disciplina **Laboratório de Sistemas Microprocessados (ENE0440)**, Universidade de Brasília, 2026/2.
 
