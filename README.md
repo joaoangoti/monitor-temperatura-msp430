@@ -122,6 +122,13 @@ CH1 2026-11-30 15:02:20 T=9.7 [ALARME]
 Lista de materiais e mapeamento de pinos: [`hardware/componentes.md`](hardware/componentes.md).
 Custo total dos componentes: **R$ 264,31**.
 
+## Vídeo do funcionamento
+
+
+https://github.com/user-attachments/assets/5ec6f417-ec5b-4787-a44f-5d8224507171
+
+
+
 ## Como compilar e gravar
 
 1. Abra o projeto no **Code Composer Studio**.
