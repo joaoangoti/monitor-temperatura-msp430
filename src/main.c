@@ -34,8 +34,8 @@
 #define TEMP_INVALIDA   INT16_MIN
 
 /* Limites padrao em decimos de grau C (2.0 a 8.0 C = refrigerador de vacinas) */
-#define LIM_MIN_PADRAO  170
-#define LIM_MAX_PADRAO  270
+#define LIM_MIN_PADRAO  20
+#define LIM_MAX_PADRAO  80
 
 #define ALARME_CONFIRMA 5          /* atualizacoes seguidas fora da faixa p/ disparar (evita porta aberta) */
 #define LOG_EVERY_N     30         /* grava no log a cada N atualizacoes (30 x 2 s = 1 min) */
