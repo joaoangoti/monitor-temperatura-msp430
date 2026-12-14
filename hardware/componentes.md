@@ -33,3 +33,11 @@
 | P4.4 / P4.5 | USCI_A1 UART | Serial via USB, 9600 bps 8N1 |
 | P5.4 / P5.5 | UCS | Cristal XT1 32,768 kHz |
 | 3V3 / GND | Alimentação | VCC do DS1302 e terra comum |
+
+## Esquemático elétrico
+
+![Esquemático elétrico](esquematico-eletrico.png)
+
+## Montagem no protoboard
+
+![Montagem no Fritzing](montagem-fritzing.png)
